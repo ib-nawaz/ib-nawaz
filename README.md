@@ -127,9 +127,8 @@
 <h3>Tools & Platforms</h3>
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode" height="50"/>
-<!--<img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-avatar/avatars/antigravity.webp"
-     style="border-radius: 10px;"
-     height="50"/>-->
+
+<img src="https://images.weserv.nl/?url=raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-avatar/avatars/antigravity.webp&output=png&mask=circle" height="50" alt="Antigravity" />
 
 </td>
 </tr>
@@ -139,10 +138,13 @@
 
 ## GIthub Stats :
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ib-nawaz&theme=maroongold&hide_border=false&include_all_commits=true&count_private=false&layout=compact"/>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ib-nawaz&theme=maroongold&layout=compact)
 
 <br>
 
 <img src="https://streak-stats.demolab.com/?user=ib-nawaz&theme=merko&hide_border=false"/>
 
-<!-- <img src="https://github-readme-stats.shion.dev/api?username=ib-nawaz&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false"/> -->
+<br>
+
+<!--<img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=ib-nawaz&theme=tokyonight&hide_border=false&count_private=false" />-->
+
